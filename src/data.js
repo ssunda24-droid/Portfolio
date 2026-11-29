@@ -14,7 +14,7 @@ export const projects = [
     number: '01', title: 'JobFit RAG', category: 'AI · RAG · Streamlit', year: '2026',
     description: 'A grounded resume and job matching assistant that finds relevant evidence, evaluates requirements, and explains where a candidate stands.',
     highlights: ['SUPPORTED / PARTIAL / MISSING classification', 'Deterministic match scoring', 'Resume evidence retrieval'],
-    stack: ['LangChain', 'ChromaDB', 'Hugging Face', 'Groq'], url: 'https://jobfit-rag.streamlit.app/', tone: 'lavender', mark: 'JF',
+    stack: ['LangChain', 'ChromaDB', 'Hugging Face', 'Groq'], url: 'https://jobfit-rag-omega.vercel.app/', tone: 'lavender', mark: 'JF',
   },
   {
     number: '02', title: 'Modular NotebookLM Clone', category: 'Generative AI · RAG', year: '2026',
