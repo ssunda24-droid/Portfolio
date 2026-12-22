@@ -1,11 +1,34 @@
-import { ArrowDownRight, ArrowUpRight, Github, Linkedin, Mail } from 'lucide-react';
-import SectionLabel from './SectionLabel.jsx';
+import { ArrowUpRight, Github, Linkedin, Mail } from 'lucide-react';
+
+function PaperPlane() {
+  return <svg viewBox="0 0 320 240" className="h-auto w-full max-w-[360px]" aria-hidden="true">
+    <path d="M30 200 C90 190 120 150 160 150 C200 150 190 190 230 170" fill="none" stroke="#1f2028" strokeWidth="3" strokeDasharray="2 10" strokeLinecap="round" opacity=".5"/>
+    <g className="float">
+      <path d="M220 40 L300 70 L230 150 Z" fill="#fff"/>
+      <path d="M220 40 L300 70 L210 110 Z" fill="#f7f7f7"/>
+      <path d="M210 110 L230 150 L236 104 Z" fill="#dde0e4"/>
+      <path d="M220 40 L300 70 L230 150 Z M210 110 L300 70" fill="none" stroke="#1f2028" strokeWidth="3" strokeLinejoin="round"/>
+    </g>
+    <circle cx="60" cy="60" r="14" fill="#855b1a" opacity=".25"/>
+    <circle cx="110" cy="100" r="6" fill="#855b1a" opacity=".35"/>
+  </svg>;
+}
 
 export default function ContactSection({ profile }) {
-  return <section className="relative overflow-hidden border-t border-[#dfe2dc] bg-[#e8ece5] px-[6%] py-20 sm:py-28" id="contact"><div className="mx-auto max-w-[1200px]">
-    <div className="flex flex-wrap items-center justify-between gap-4"><SectionLabel number="05">THE NEXT CHAPTER</SectionLabel><span className="font-['DM_Mono',monospace] text-[10px] uppercase tracking-[0.06em] text-[#69776e]">HAVE A GOOD ONE IN MIND?</span></div>
-    <h2 className="mt-16 font-['Playfair_Display',serif] text-[clamp(48px,8vw,96px)] leading-[1.05]">Let’s make<br/><em className="text-[#b56a4c]">something matter.</em></h2>
-    <div className="mt-12 flex flex-col gap-8 border-t border-[#cfd7ce] pt-6 sm:flex-row sm:items-end sm:justify-between"><a className="inline-flex max-w-full items-center gap-3 break-all font-['Playfair_Display',serif] text-[20px] text-[#26362e] hover:text-[#b56a4c] sm:text-[24px]" href={`mailto:${profile.email}`}>{profile.email}<ArrowUpRight size={18} className="shrink-0"/></a><div className="flex flex-wrap gap-x-6 gap-y-3"><a className="inline-flex min-h-11 items-center gap-2 text-[14px] text-[#46544c] hover:text-[#b56a4c]" href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={16}/> LinkedIn <ArrowUpRight size={13}/></a><a className="inline-flex min-h-11 items-center gap-2 text-[14px] text-[#46544c] hover:text-[#b56a4c]" href={profile.github} target="_blank" rel="noreferrer"><Github size={16}/> GitHub <ArrowUpRight size={13}/></a></div></div>
-    <a className="absolute bottom-8 right-[6%] hidden size-14 items-center justify-center rounded-full border border-[#aeb7af] text-[#26362e] transition-colors hover:bg-[#26362e] hover:text-white sm:flex" href={`mailto:${profile.email}`} aria-label="Email Smruthi"><Mail size={22}/><ArrowDownRight size={15} className="absolute bottom-2 right-2"/></a>
-  </div></section>;
+  const secondary = 'inline-flex h-14 items-center gap-2 rounded-full border-2 border-ink/20 px-6 text-[17px] font-medium text-ink transition-colors hover:border-ink';
+
+  return <section className="mx-auto max-w-[1440px] px-[5vw] py-16 lg:py-24" id="contact">
+    <div className="grid items-center gap-10 overflow-hidden rounded-3xl bg-sun px-8 py-14 text-ink sm:px-12 lg:grid-cols-[1.4fr_1fr] lg:px-16 lg:py-20">
+      <div>
+        <h2 className="text-[clamp(30px,4vw,48px)] font-medium leading-[1.15]">Have a project in mind, or just want to say hi?</h2>
+        <p className="mt-5 max-w-[560px] text-[18px] leading-[1.6] text-ink/75">I’m open to software engineering roles and interesting collaborations. My inbox is always open — I’ll get back to you soon.</p>
+        <div className="mt-10 flex flex-wrap gap-3">
+          <a className="inline-flex h-14 items-center gap-3 rounded-full bg-ink px-8 text-[17px] font-medium text-white transition-opacity hover:opacity-85" href={`mailto:${profile.email}`}><Mail size={18}/> Email me</a>
+          <a className={secondary} href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={18}/> LinkedIn <ArrowUpRight size={15}/></a>
+          <a className={secondary} href={profile.github} target="_blank" rel="noreferrer"><Github size={18}/> GitHub <ArrowUpRight size={15}/></a>
+        </div>
+      </div>
+      <div className="hidden justify-center lg:flex"><PaperPlane/></div>
+    </div>
+  </section>;
 }

@@ -36,11 +36,22 @@ export const projects = [
   },
 ];
 
-export const experience = [
-  { company: 'Comcast', role: 'Software Development Engineer 2', location: 'Chennai, India', dates: 'Apr 2026 — Jul 2026', points: ['Contribute to PI planning and sprint ceremonies to scope, estimate, and prioritize work.', 'Drive the frontend migration from JavaScript to TypeScript to improve safety and maintainability.', 'Review merge requests and support consistent engineering practices.'] },
-  { company: 'Comcast', role: 'Software Development Engineer 1', location: 'Chennai, India', dates: 'Jul 2024 — Mar 2026', points: ['Built 25+ reusable React components for an enterprise agent portal spanning checkout, subscriptions, and customer workflows.', 'Turned business requirements and backend data into scalable interfaces with reliable state management.', 'Improved quality with Jest and React Testing Library; helped migrate a legacy portal, increasing agent adoption by 30%.'] },
-  { company: 'Comcast', role: 'Development Intern', location: 'Chennai, India', dates: 'Jan 2024 — Jul 2024', points: ['Built frontend features with HTML, CSS, JavaScript, and React, following shared component and code quality practices.', 'Partnered with senior engineers in pair programming and contributed to Agile delivery, Git, and CI/CD workflows.'] },
-];
+export const journey = {
+  company: 'Comcast',
+  location: 'Chennai, India',
+  dates: 'Jan 2024 — Jul 2026',
+  summary: 'I joined as an intern and grew into a Software Development Engineer 2, working on the portal customer service agents use every day to handle checkout, subscriptions, and customer accounts.',
+  roles: [
+    { title: 'Development Intern', dates: 'Jan 2024 — Jul 2024' },
+    { title: 'Software Development Engineer 1', dates: 'Jul 2024 — Mar 2026' },
+    { title: 'Software Development Engineer 2', dates: 'Apr 2026 — Jul 2026' },
+  ],
+  highlights: [
+    { icon: 'boxes', tone: 'sun', title: 'Building the component library', text: 'Built 25+ reusable React components, backed by Jest and React Testing Library tests, so new agent workflows came together from shared, reliable pieces.' },
+    { icon: 'migrate', tone: 'sky', title: 'Moving agents to a new portal', text: 'Helped migrate agents off a legacy portal onto a modern one, which increased agent adoption by 30%.' },
+    { icon: 'code', tone: 'rose', title: 'Leading the TypeScript migration', text: 'Drove the move from JavaScript to TypeScript and reviewed merge requests to keep the codebase safe and easy to change.' },
+  ],
+};
 
 export const education = [
   { school: 'University of North Carolina at Charlotte', degree: 'M.S. in Computer Science', detail: 'Expected May 2028', place: 'Charlotte, NC' },
@@ -52,4 +63,17 @@ export const skills = [
   { label: 'Frameworks & libraries', items: ['React', 'Node.js', 'Streamlit', 'Jest', 'React Testing Library', 'Tailwind CSS'] },
   { label: 'Tools & platforms', items: ['Git', 'GitHub', 'Jenkins', 'Jira'] },
   { label: 'Data & APIs', items: ['REST APIs', 'Axios / Fetch', 'JSON', 'HTTP', 'SQL basics'] },
+];
+
+export const focus = [
+  { title: 'Frontend engineering', icon: 'layout', tone: 'sun', text: 'Reusable React components, clean state management, and interfaces that stay fast and accessible as they grow.' },
+  { title: 'Applied AI', icon: 'sparkles', tone: 'sky', text: 'Retrieval-augmented tools that ground answers in real sources and explain their reasoning instead of guessing.' },
+  { title: 'Quality & craft', icon: 'flask', tone: 'rose', text: 'Testing with Jest and React Testing Library, careful reviews, and migrations that leave code easier to change.' },
+];
+
+export const stats = [
+  { value: '25+', label: 'reusable React components shipped', tone: 'sun' },
+  { value: '30%', label: 'higher adoption after a portal migration', tone: 'sky' },
+  { value: '2.5 yrs', label: 'building enterprise tools at Comcast', tone: 'rose' },
+  { value: '4', label: 'side projects live on the web', tone: 'leaf' },
 ];

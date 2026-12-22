@@ -1,20 +1,35 @@
-import { ArrowDown } from 'lucide-react';
+import { ArrowDown, ArrowRight, MapPin } from 'lucide-react';
+import HeroIllustration from './HeroIllustration.jsx';
 
 export default function HeroSection({ profile }) {
-  return <section className="relative mx-auto flex min-h-[calc(100svh-68px)] max-w-[1440px] flex-col justify-between px-[6%] pb-6 pt-6 md:min-h-[calc(100svh-76px)] md:pb-8 md:pt-8" id="home">
-    <div className="flex items-start justify-between gap-4 font-['DM_Mono',monospace] text-[10px] uppercase tracking-[0.06em] text-[#69776e] sm:text-[11px]">
-      <span className="inline-flex items-center gap-2"><i className="size-2 rounded-full bg-[#779875]"/> OPEN TO WHAT’S NEXT</span><span className="text-right">BASED IN {profile.location.toUpperCase()}</span>
-    </div>
-    <div className="my-16 max-w-[1000px] py-8 md:my-20">
-      <p className="mb-5 font-['DM_Mono',monospace] text-[10px] uppercase tracking-[0.1em] text-[#69776e] sm:text-[11px]">HELLO, I’M SMRUTHI</p>
-      <h1 className="font-['Playfair_Display',serif] text-[clamp(52px,8vw,112px)] leading-[1.04] text-[#1d2824]">Thoughtful code.<br/><em className="font-medium text-[#b56a4c]">Human</em> experiences.</h1>
-      <div className="mt-8 flex max-w-[650px] items-end justify-between gap-8 sm:mt-10">
-        <p className="max-w-[530px] text-[16px] leading-7 text-[#536158] sm:text-[17px]">{profile.intro}</p>
-        <a className="grid size-12 shrink-0 place-items-center rounded-full border border-[#aeb7af] text-[#26362e] transition-colors hover:bg-[#26362e] hover:text-white" href="#work" aria-label="Explore selected work"><ArrowDown size={19}/></a>
+  return <section className="mx-auto max-w-[1440px] px-[5vw] pb-16 pt-8 lg:pb-24 lg:pt-12" id="home">
+    <div className="grid items-center gap-12 lg:min-h-[calc(100svh-240px)] lg:grid-cols-2 lg:gap-16">
+      <div className="order-2 lg:order-1">
+        <span className="inline-flex items-center gap-2 rounded-full bg-bg-2 px-4 py-2 text-[14px] text-fg-2">
+          <span className="relative flex size-2.5"><span className="absolute inline-flex size-full animate-ping rounded-full bg-[#30c85e] opacity-60 motion-reduce:hidden"/><span className="relative inline-flex size-2.5 rounded-full bg-[#30c85e]"/></span>
+          Open to new opportunities
+        </span>
+        <h1 className="mt-6 text-[clamp(38px,5vw,64px)] font-medium leading-[1.12] tracking-[-0.01em] text-fg">
+          Hi, I’m Smruthi. I build interfaces that make <span className="relative isolate whitespace-nowrap"><span className="absolute inset-x-0 bottom-[0.08em] -z-10 h-[0.32em] rounded-sm bg-sun/80 dark:bg-honey/60"/>complex</span> things feel simple.
+        </h1>
+        <p className="mt-6 max-w-[560px] text-[clamp(18px,1.6vw,22px)] leading-[1.5] text-fg-2">
+          Software engineer working across frontend and applied AI. Previously at Comcast, now pursuing an M.S. in Computer Science.
+        </p>
+        <div className="mt-10 flex flex-wrap gap-4">
+          <a className="inline-flex h-14 items-center gap-3 rounded-full bg-fg px-8 text-[17px] font-medium text-bg transition-opacity hover:opacity-85" href="#work">See my work <ArrowRight size={18}/></a>
+          <a className="inline-flex h-14 items-center rounded-full border-2 border-line px-8 text-[17px] font-medium text-fg transition-colors hover:border-fg" href="#contact">Get in touch</a>
+        </div>
+        <p className="mt-8 inline-flex items-center gap-2 text-[15px] text-fg-2"><MapPin size={16}/> {profile.location}</p>
+      </div>
+
+      <div className="order-1 mx-auto w-full max-w-[600px] lg:order-2">
+        <HeroIllustration/>
       </div>
     </div>
-    <div className="grid grid-cols-2 gap-3 border-t border-[#dfe2dc] pt-4 font-['DM_Mono',monospace] text-[9px] uppercase tracking-[0.05em] text-[#69776e] sm:grid-cols-3 sm:text-[10px]">
-      <span>SOFTWARE ENGINEER</span><span className="text-right sm:text-center">FRONTEND · AI · PRODUCT</span><span className="col-span-2 sm:col-span-1 sm:text-right">35°13′ N&nbsp; 80°50′ W</span>
-    </div>
+
+    <a className="group mt-12 hidden items-center gap-4 text-[17px] text-fg-2 hover:text-fg lg:inline-flex" href="#highlights">
+      <span className="grid size-14 place-items-center rounded-full border-2 border-line transition-all group-hover:border-fg group-hover:translate-y-1"><ArrowDown size={20}/></span>
+      Scroll down
+    </a>
   </section>;
 }
