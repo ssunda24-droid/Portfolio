@@ -1,4 +1,4 @@
-# Smruthi Sundar Portfolio
+# Smruthi Sundar Portfolio - [here](https://smruthi-portfolio-kappa.vercel.app/)
 
 A responsive personal portfolio built with React, Vite, and Tailwind CSS. It presents selected projects, professional experience, education, skills, and contact links.
 
